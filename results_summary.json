@@ -1,0 +1,63 @@
+{
+  "raw_shape": [
+    17379,
+    17
+  ],
+  "clean_shape": [
+    17379,
+    23
+  ],
+  "cleaning_report": {
+    "original_rows": 17379,
+    "duplicate_rows_removed": 0,
+    "rows_removed_invalid_or_missing_key_fields": 0,
+    "rows_after_cleaning": 17379,
+    "missing_cells_after_cleaning": 0,
+    "target_iqr_lower_fence": -321.5,
+    "target_iqr_upper_fence": 642.5,
+    "target_iqr_outliers_reviewed_not_automatically_removed": 505
+  },
+  "test_fraction": 0.2,
+  "selected_model_by_validation_rmse": "Random Forest",
+  "test_metrics": {
+    "Random Forest": {
+      "Validation_RMSE": 81.3756598853741,
+      "MAE": 50.896876449739906,
+      "RMSE": 76.38144974697097,
+      "R2": 0.8799897288449058
+    },
+    "Gradient Boosting": {
+      "Validation_RMSE": 93.9828483026523,
+      "MAE": 66.99204187962891,
+      "RMSE": 95.88119102729992,
+      "R2": 0.8108921909821689
+    },
+    "Linear Regression": {
+      "Validation_RMSE": 136.32844755378878,
+      "MAE": 120.70878417249975,
+      "RMSE": 164.40501415151797,
+      "R2": 0.444002626043824
+    }
+  },
+  "tuning": {
+    "Linear Regression": {
+      "validation_RMSE": 136.32844755378878
+    },
+    "Random Forest": {
+      "best_params": {
+        "model__max_depth": 18,
+        "model__min_samples_leaf": 1,
+        "model__n_estimators": 150
+      },
+      "validation_RMSE": 81.3756598853741
+    },
+    "Gradient Boosting": {
+      "best_params": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 3,
+        "model__n_estimators": 150
+      },
+      "validation_RMSE": 93.9828483026523
+    }
+  }
+}
