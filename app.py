@@ -1,7 +1,14 @@
 import streamlit as st
 from src.pipeline import load_dataset, clean_and_engineer
 
-st.set_page_config(page_title="Bike Sharing ML Dashboard", page_icon="🚲", layout="wide")
+st.set_page_config(
+    page_title="Bike Sharing ML Dashboard",
+    page_icon="🚲",
+    layout="wide",
+    initial_sidebar_state="expanded"
+)
+
+st.set_option("client.showSidebarNavigation", True)
 
 @st.cache_data(show_spinner="Loading the UCI dataset...")
 def get_data():
